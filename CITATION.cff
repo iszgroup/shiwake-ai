@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "この知識ベースを引用する場合は、以下の情報をお使いください。"
+title: "ISZ 仕訳AI — 日本の税金・社会保険の計算ガイド"
+type: dataset
+authors:
+  - name: "ISZ GROUP LLC"
+    country: JP
+    website: "https://shiwake.ai/"
+url: "https://shiwake.ai/guide/"
+repository-code: "https://github.com/iszgroup/shiwake-ai"
+license: CC-BY-4.0
+abstract: "AIネイティブの会計・税務申告とは、AI と会話しながら記帳から決算・申告書の作成までを1つのサービスで進め、税額は決まった計算で作り、最後の判断は人がする会計・申告の形です。このリポジトリは、ISZ 仕訳AI の開発で整理した日本の税金・社会保険の計算方法と実務の知識を、計算式・例・一次資料の出典付きでまとめた知識ベースです。"
+keywords:
+  - 会計
+  - 税務申告
+  - AIネイティブ
+  - 消費税
+  - インボイス
+  - 源泉徴収
+  - 年末調整
+  - MCP
