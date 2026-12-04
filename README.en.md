@@ -7,7 +7,7 @@
 
 [日本語](README.md) ｜ [简体中文](README.zh-CN.md) ｜ [English](README.en.md)
 
-**ISZ™ Shiwake AI (ISZ™ 仕訳AI)** is an **AI bookkeeping service for Japanese tax accounting firms (税理士事務所) and small businesses**. Snap a photo of a receipt, invoice or bank passbook and upload it: the AI reads it and drafts a **journal entry (仕訳)** with the account title, consumption-tax category and description. It exports CSV files that import directly into Japanese accounting software — Yayoi, freee, Money Forward Cloud, TKC and others — and stores the source documents in a form that meets Japan's Electronic Books Preservation Act (電子帳簿保存法).
+**ISZ™ Shiwake AI (ISZ™ 仕訳AI)** is an **AI-native accounting and tax filing service** in Japan for small and medium-sized businesses and sole proprietors that file their own returns, and for tax accountants and accounting firms (税理士・会計事務所) that support their clients' filings. Snap a photo of a receipt, invoice or bank passbook and upload it: the AI reads it and drafts a **journal entry (仕訳)** with the account title, consumption-tax category and description. It exports CSV files that import directly into Japanese accounting software — Yayoi, freee, Money Forward Cloud, TKC and others — and stores the source documents in a form that meets Japan's Electronic Books Preservation Act (電子帳簿保存法).
 
 This repository is a **knowledge base**. It documents the Japanese tax and social insurance rules organized while building ISZ™ Shiwake AI — consumption tax, the qualified invoice system, withholding tax, social insurance premiums, income tax and year-end adjustment, depreciation, corporate tax, electronic record keeping and filing deadlines — with formulas, worked examples and links to primary sources. The guides are written in Japanese.
 
